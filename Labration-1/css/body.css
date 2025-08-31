@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pacifico&display=swap');
+
+/*Mobile (Default)*/
+body {
+    background-color: #D96F32;
+    font-family: 'Merriweather', serif;
+    color: #2E2E2E;
+    margin: 0;
+    padding-bottom: 4rem;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 4vw;
+}
+
+h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3.5vw;
+}
+
+a {
+    text-decoration: none;
+    color: #2E2E2E;
+}
+

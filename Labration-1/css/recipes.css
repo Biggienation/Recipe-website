@@ -1,0 +1,66 @@
+/*mobile*/
+.recipe-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 1rem
+}
+
+.container article{
+    border-radius: 2rem;
+    overflow: hidden;
+    border: 1px solid #6B4C2C;
+}
+.container p{
+    display: block;
+    text-align: center;
+    margin:0 0 .5rem;
+    font-weight:700;
+    font-size:1.25rem;
+}
+
+.container h1
+{
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.container h2 {
+    text-align: center;
+    display: block;
+    background-color: #F8B259;
+}
+
+.container ul {
+    list-style: none;
+}
+
+#grid-recipe-img {
+    grid-row: span 2;
+}
+#grid-recipe-instructions,
+#grid-checkboxes{
+    background-color: #FFEED8;
+}
+
+/*tablet*/
+@media (min-width: 768px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+    .container article{
+    border-radius: 3rem;
+}
+}
+
+/*desktop*/
+@media (min-width: 1024px) {
+    .container article{
+    border-radius: 5rem;
+}
+}

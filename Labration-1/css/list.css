@@ -1,0 +1,72 @@
+/*mobile*/
+a.list-btn {
+    background: #F8B259;
+    text-align: center;
+    display: block;
+    align-self: flex-end;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    width: 100%;
+    height: auto;
+}
+
+a.list-btn:hover {
+    background: #C75D2C;
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 20px;
+}
+
+.container article {
+    background-color: #FFEED8;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin: 1rem;
+    border-radius: 2rem;
+    background-size: cover;
+    background-position: center;
+    min-height: 200px;
+    overflow: hidden;
+}
+
+
+#ragu {
+    background-image: url('../img/Klassisk-ragu-bolognese-.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#marry-me-chicken {
+    background-image: url('../img/Marry-me-chicken.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .container article {
+        min-height: 350px; /* taller for tablet */
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .container article {
+        min-height: 450px; /* more height for desktop */
+    }
+}

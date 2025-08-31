@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ragu",
+    "title": "Klassisk ragu bolognese",
+    "description": "Short description of the recipe.",
+    "url": "recipe-1.html"
+  },
+  {
+    "id": "marry-me-chicken",
+    "title": "Marry Me Chicken",
+    "description": "Short description of the recipe.",
+    "url": "recipe-2.html"
+  },
+  {
+    "id": "vegan-lasagna",
+    "title": "Vegan Lasagna",
+    "description": "Short description of the recipe.",
+    "url": "#"
+  }
+]

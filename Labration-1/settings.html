@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Book - Settings</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/start.css">
+    <link rel="stylesheet" href="css/settings.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/body.css">
+</head>
+<body>
+
+    <header>
+        <!--Top Navigation Menu-->
+        <div class="header-top">
+            <div class="left-group">
+                <a href="start.html"><img id="logo" src="img/logo.png" alt="Recipe Book logo"></a>
+
+                <nav id="navbar-desktop" aria-label="Primary">
+                    <a href="list.html">Recipes</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="settings.html">Settings</a>
+                </nav>
+            </div>
+
+            <div class="right-group">
+                <img src="img/loupe.png" class="search-icon" alt="Search recipes">
+                <img src="img/book-mark.png" class="book-mark-icon" alt="View saved recipes">
+                <img src="img/menu.png" class="menu-icon" onclick="myFunction()" alt="Open menu">
+            </div>
+        </div>
+
+        <nav id="navbar-mobile" aria-label="Mobile">
+            <a href="list.html">Recipes</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="user-settings-section">
+            <!-- User settings form -->
+            <article class="user-settings">
+                <form method="post" action="">
+                    <fieldset>
+                        <legend>User Settings</legend>
+                        <p>
+                            <label for="username">Username:</label>
+                            <input type="text" id="username" name="username" required autocomplete="username">
+                        </p>
+                        <p>
+                            <label for="password">Create a password:</label>
+                            <input type="password" id="password" name="password" required autocomplete="new-password">
+                        </p>
+                        <input type="submit" value="Submit" class="submit">
+                    </fieldset>
+                </form>
+            </article>
+
+            <!-- Newsletter form -->
+            <article class="newsletter">
+                <form method="post" id="newsletter-form" action="">
+                    <fieldset>
+                        <legend>Newsletter</legend>
+                        <p>
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required placeholder="Name" autocomplete="name">
+                        </p>
+                        <p>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required placeholder="xxxxx@gmail.com" autocomplete="email">
+                        </p>
+                        <input type="submit" value="Subscribe" class="submit">
+                        <div id="feedback"></div>
+                    </fieldset>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Recipe Book. All rights reserved.
+    </footer>
+
+    <script src="js/menuToggle.js"></script>
+    <script src="js/newsLetter.js"></script>
+    <script src="js/userSettings.js"></script>
+
+</body>
+</html>

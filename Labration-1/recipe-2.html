@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe 1 - Marry Me Chicken</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/body.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/recipes.css">
+</head>
+<body>
+    <header>
+        <!--Top Navigation Menu-->
+        <div class="header-top">
+            <div class="left-group">
+                <a href="start.html"><img id="logo" src="img/logo.png" alt="Recipe Book logo"></a>
+
+                <nav id="navbar-desktop" aria-label="Primary">
+                    <a href="list.html">Recipes</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="settings.html">Settings</a>
+                </nav>
+            </div>
+
+            <div class="right-group">
+                <img src="img/loupe.png" class="search-icon" alt="Search recipes">
+                <img src="img/book-mark.png" class="book-mark-icon" alt="View saved recipes">
+                <img src="img/menu.png" class="menu-icon" onclick="myFunction()" alt="Open menu">
+            </div>
+        </div>
+
+        <nav id="navbar-mobile" aria-label="Mobile">
+            <a href="list.html">Recipes</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <article id="grid-recipe-img">
+                <h1>Marry Me Chicken</h1>
+                <img src="img/Marry-me-chicken.jpeg" alt="Marry Me Chicken served in a skillet with creamy sauce" class="recipe-img">
+            </article>
+
+            <article id="grid-checkboxes">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li><label><input type="checkbox"> 2 Tbsp unsalted butter (28 g)</label></li>
+                    <li><label><input type="checkbox"> 4 cloves garlic, minced</label></li>
+                    <li><label><input type="checkbox"> ½ tsp each: salt, oregano, crushed red pepper flakes</label></li>
+                    <li><label><input type="checkbox"> ¼ tsp ground black pepper</label></li>
+                    <li><label><input type="checkbox"> ½ cup sun-dried tomatoes, roughly chopped</label></li>
+                    <li><label><input type="checkbox"> 1 cup vegetable broth (236 mL)</label></li>
+                    <li><label><input type="checkbox"> 2 × 15-oz (425 g) cans chickpeas, drained</label></li>
+                    <li><label><input type="checkbox"> 1 cup heavy cream (can substitute half-and-half)</label></li>
+                    <li><label><input type="checkbox"> ½ cup grated Parmesan</label></li>
+                    <li><label><input type="checkbox"> 2 Tbsp chopped fresh basil</label></li>
+                </ul>
+            </article>
+
+            <article id="grid-recipe-instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li><label><input type="checkbox"> Flavor base: Heat butter, garlic, salt, oregano, red pepper flakes, and black pepper in a large sauté pan. Cook for 2 minutes until garlic is fragrant.</label></li>
+                    <li><label><input type="checkbox"> Fillings: Stir in sun-dried tomatoes, vegetable broth, and chickpeas. Cook uncovered on medium for 5 minutes.</label></li>
+                    <li><label><input type="checkbox"> Finish: Remove from heat. Stir in cream, Parmesan, and basil. Serve warm with crusty bread.</label></li>
+                </ol>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Recipe Book. All rights reserved.
+    </footer>
+
+    <script src="js/menuToggle.js"></script>
+</body>
+</html>

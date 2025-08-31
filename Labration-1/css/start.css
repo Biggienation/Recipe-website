@@ -1,0 +1,109 @@
+/*mobile*/
+.welcome {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Buttons */
+.btn {
+  background: #F8B259;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.2s;
+  color: white;
+}
+
+.btn:hover {
+  background: #6D2323;
+}
+
+/* Slideshow container */
+.slideshow-container {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  background-color: #FFEED8;
+  border-radius: 8px;
+}
+
+/* Slides */
+.featured-recipe {
+  display: none;
+  padding: 2rem;
+  border-radius: 8px;
+  color: white;
+  ;
+}
+
+/* Example backgrounds */
+#featured-recipe-1 {
+  background: url('../img/Klassisk-ragu-bolognese-.jpg') center/cover no-repeat;
+}
+#featured-recipe-2 {
+  background: url('../img/Marry-me-chicken.jpeg') center/cover no-repeat;
+}
+#featured-recipe-3 {
+  background: url('../img/example3.jpg') center/cover no-repeat;
+}
+
+/* Navigation arrows */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  border-radius: 3px;
+  user-select: none;
+  background: rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.prev:hover, .next:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.prev {
+  left: 0;
+}
+
+.next {
+  right: 0;
+}
+
+/* Dots */
+.dots {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 4px;
+  background-color: #F8B259;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #C75D2C;
+}
+
+
+/*desktop*/
+@media screen and (min-width: 1024px) {
+    .welcome {
+        padding: 4rem 0;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe 1 - Klassisk ragu bolognese</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/body.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/recipes.css">
+</head>
+<body>
+    <header>
+        <!--Top Navigation Menu-->
+        <div class="header-top">
+            <div class="left-group">
+                <a href="start.html"><img id="logo" src="img/logo.png" alt="Recipe Book logo"></a>
+
+                <nav id="navbar-desktop" aria-label="Primary">
+                    <a href="list.html">Recipes</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="settings.html">Settings</a>
+                </nav>
+            </div>
+
+            <div class="right-group">
+                <img src="img/loupe.png" class="search-icon" alt="Search recipes">
+                <img src="img/book-mark.png" class="book-mark-icon" alt="View saved recipes">
+                <img src="img/menu.png" class="menu-icon" onclick="myFunction()" alt="Open menu">
+            </div>
+        </div>
+
+        <nav id="navbar-mobile" aria-label="Mobile">
+            <a href="list.html">Recipes</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <article id="grid-recipe-img">
+                <h1>Klassisk ragu bolognese</h1>
+                <img src="img/Klassisk-ragu-bolognese-.jpg" alt="A plate of Klassisk ragu bolognese" class="recipe-img">
+            </article>
+
+            <article id="grid-checkboxes">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li><label><input type="checkbox"> Pork belly 150g</label></li>
+                    <li><label><input type="checkbox"> Beef mince 300g</label></li>
+                    <li><label><input type="checkbox"> Onion (finely chopped) 1</label></li>
+                    <li><label><input type="checkbox"> Carrot (finely chopped) 1</label></li>
+                    <li><label><input type="checkbox"> Celery stalks (finely chopped) 2</label></li>
+                    <li><label><input type="checkbox"> White wine 1dl</label></li>
+                    <li><label><input type="checkbox"> Milk 1dl</label></li>
+                    <li><label><input type="checkbox"> Beef stock 3dl</label></li>
+                    <li><label><input type="checkbox"> Crushed tomatoes 1 can</label></li>
+                    <li><label><input type="checkbox"> Olive oil</label></li>
+                    <li><label><input type="checkbox"> Salt</label></li>
+                    <li><label><input type="checkbox"> Pepper</label></li>
+                </ul>
+            </article>
+
+            <article id="grid-recipe-instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li><label><input type="checkbox"> Start by cutting the pork into very small pieces. Fry it in the pan until cooked through.</label></li>
+                    <li><label><input type="checkbox"> Add 3 tablespoons of olive oil and add finely chopped carrot, celery and onion. Sauté until onion is translucent.</label></li>
+                    <li><label><input type="checkbox"> Add the minced meat and cook it through. Pour in the wine and let it absorb thoroughly.</label></li>
+                    <li><label><input type="checkbox"> Add the tomatoes and 2 dl of the broth. Simmer for about 2 hours, adding more broth if needed. Stir in milk near the end to balance acidity.</label></li>
+                    <li><label><input type="checkbox"> Optional: If serving with dried pasta, add 1 cup of cream before serving.</label></li>
+                    <li><label><input type="checkbox"> Season with salt and pepper.</label></li>
+                </ol>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Recipe Book. All rights reserved.
+    </footer>
+
+    <script src="js/menuToggle.js"></script>
+</body>
+</html>

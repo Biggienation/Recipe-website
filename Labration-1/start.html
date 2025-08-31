@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Recipe-book</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/start.css">
+        <link rel="stylesheet" href="css/footer.css">
+        <link rel="stylesheet" href="css/header.css">
+        <link rel="stylesheet" href="css/body.css">
+    </head>
+
+    <body>
+
+<header>
+        <!--Top Navigation Menu-->
+        <div class="header-top">
+            <div class="left-group">
+                <a href="start.html"><img id="logo" src="img/logo.png" alt="Recipe Book logo"></a>
+
+                <nav id="navbar-desktop" aria-label="Primary">
+                    <a href="list.html">Recipes</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="settings.html">Settings</a>
+                </nav>
+            </div>
+
+            <div class="right-group">
+                <img src="img/loupe.png" class="search-icon" alt="Search recipes">
+                <img src="img/book-mark.png" class="book-mark-icon" alt="View saved recipes">
+                <img src="img/menu.png" class="menu-icon" onclick="myFunction()" alt="Open menu">
+            </div>
+        </div>
+
+        <nav id="navbar-mobile" aria-label="Mobile">
+            <a href="list.html">Recipes</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2 id="user"></h2>
+            <h1>Welcome to the Recipe Book</h1>
+            <p>Discover delicious recipes, cooking tips, and culinary inspiration.</p>
+        </section>
+
+        <!--slideshow-->
+        <section class="slideshow-container">
+            <!--Slide 1-->
+            <article class="featured-recipe" id="featured-recipe-1">
+                <h2>Featured Recipe Title</h2>
+                <a href="recipe-1.html" class="btn">Explore recipe</a>
+                <p>Short description of the featured recipe.</p>
+            </article>
+
+            <!--Slide 2-->
+            <article class="featured-recipe" id="featured-recipe-2">
+                <h2>Featured Recipe Title</h2>
+                <a href="recipe-2.html" class="btn">Explore recipe</a>
+                <p>Short description of the featured recipe.</p>
+            </article>
+
+            <!--Slide 3-->
+            <article class="featured-recipe" id="featured-recipe-3">
+                <h2>Featured Recipe Title</h2>
+                <a href="#" class="btn">Explore recipe</a>
+                <p>Short description of the featured recipe.</p>
+            </article>
+
+            <!--Slideshow Navigation-->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </section>
+
+        <!--Dots-->
+        <div class="dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </main>
+
+        <footer>
+            &copy; 2025 Recipe Book. All rights reserved.
+        </footer>
+
+        <script src="js/menuToggle.js"></script>
+        <script src="js/slides.js"></script>
+        <script src="js/displayUser.js"></script>
+    </body>
+
+    </html>

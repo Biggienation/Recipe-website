@@ -1,0 +1,9 @@
+footer {
+    background-color: #F3E9DC;
+    padding: 10px 0;
+    text-align: center;
+    color: #6B4C2C;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
